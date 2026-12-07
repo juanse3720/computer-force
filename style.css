@@ -1,0 +1,601 @@
+/* =========================================================
+   Computer Force - E-Commerce Website
+   External style sheet  |  Author: Juan Vera  |  2026
+   Colour scheme (from the Computer Force logo):
+     Navy    #0B2545  - header, footer, headings
+     Blue    #1565C0  - links, navigation, buttons
+     Orange  #FF7A00  - call-to-action, prices, highlights
+     Light   #F4F7FB  - page background
+     White   #FFFFFF  - cards and text on dark backgrounds
+   Fonts: headings/buttons "Segoe UI", body text Arial
+   ========================================================= */
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1E293B;
+  background-color: #F4F7FB;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #0B2545;
+  background-color: transparent;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 4px solid #FF7A00;
+  display: inline-block;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 0.6rem 0 0.3rem;
+}
+
+a {
+  color: #1565C0;
+  background-color: transparent;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a:hover {
+  color: #0B2545;
+}
+
+a:focus,
+button:focus,
+input:focus {
+  outline: 3px solid #FF7A00;
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  padding: 0.5rem 1rem;
+  color: #0B2545;
+  background-color: #FF7A00;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: #0B2545;
+  color: #FFFFFF;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo img {
+  width: 210px;
+}
+
+.search {
+  flex: 0 1 460px;
+  display: flex;
+}
+
+.search input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: #1E293B;
+  background-color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  border-radius: 6px 0 0 6px;
+}
+
+.search button {
+  padding: 0.6rem 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #0B2545;
+  background-color: #FF7A00;
+  border: 2px solid #FF7A00;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background-color: #FFA040;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.login-link {
+  color: #FFFFFF;
+  background-color: transparent;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #FFFFFF;
+  border-radius: 6px;
+}
+
+.login-link:hover {
+  color: #0B2545;
+  background-color: #FFFFFF;
+}
+
+.cart-link {
+  position: relative;
+  display: inline-block;
+  color: #0B2545;
+  background-color: transparent;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  min-width: 20px;
+  padding: 0 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-align: center;
+  color: #0B2545;
+  background-color: #FF7A00;
+  border-radius: 10px;
+}
+
+/* Navigation bar */
+.main-nav {
+  background-color: #1565C0;
+}
+
+.main-nav ul {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.55rem 0.9rem;
+  color: #FFFFFF;
+  background-color: #1565C0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  color: #0B2545;
+  background-color: #FFD60A;
+}
+
+/* ---------- CTA banner ---------- */
+.cta {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #FFFFFF;
+  background-color: #1565C0;
+  background-image: url("cta-banner.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+.cta-slogan {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-shadow: 0 2px 6px rgba(11, 37, 69, 0.6);
+}
+
+.cta-sub {
+  margin: 0.4rem 0 1.2rem;
+  font-size: 1.1rem;
+  color: #FFFFFF;
+  text-shadow: 0 1px 4px rgba(11, 37, 69, 0.7);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.6rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 2px solid transparent;
+}
+
+.btn-cta,
+.btn-buy {
+  color: #0B2545;
+  background-color: #FF7A00;
+  border-color: #FF7A00;
+}
+
+.btn-cta:hover,
+.btn-buy:hover {
+  color: #0B2545;
+  background-color: #FFD60A;
+  border-color: #FFD60A;
+}
+
+.btn-back {
+  color: #FFFFFF;
+  background-color: #0B2545;
+  border-color: #0B2545;
+  letter-spacing: 1px;
+}
+
+.btn-back:hover {
+  color: #0B2545;
+  background-color: #FFFFFF;
+}
+
+/* ---------- Main section ---------- */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.intro {
+  margin-top: 0.3rem;
+  color: #475569;
+}
+
+.breadcrumb {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* Index page: category grid */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Products page: 3 rows x 4 columns grid (12 products) */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.category-card,
+.product-card {
+  padding: 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3ED;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(11, 37, 69, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover,
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(11, 37, 69, 0.18);
+}
+
+.category-card a,
+.product-card a {
+  text-decoration: none;
+  color: #0B2545;
+  background-color: transparent;
+}
+
+.category-card img,
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.category-card h2,
+.product-card h2 {
+  color: #0B2545;
+  background-color: transparent;
+}
+
+.category-card a:hover h2,
+.product-card a:hover h2 {
+  color: #1565C0;
+  text-decoration: underline;
+}
+
+.category-card p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.price {
+  margin: 0.2rem 0 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #B34700;
+  background-color: transparent;
+}
+
+/* Show only the category / product chosen with the link anchor (#id) */
+.category,
+.product-detail {
+  display: none;
+}
+
+.category:target,
+.product-detail:target {
+  display: block;
+}
+
+.category:target ~ .no-selection,
+.product-detail:target ~ .no-selection {
+  display: none;
+}
+
+.link-list li {
+  margin-bottom: 0.4rem;
+}
+
+/* Detailed page: image left, specifications right */
+.detail-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-top: 1rem;
+}
+
+.detail-image {
+  flex: 0 0 45%;
+  padding: 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3ED;
+  border-radius: 10px;
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-info h2 {
+  color: #1565C0;
+  background-color: transparent;
+}
+
+.price-large {
+  font-size: 1.8rem;
+}
+
+.gst {
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: #475569;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border: 1px solid #DCE3ED;
+  vertical-align: top;
+}
+
+.spec-table th {
+  width: 35%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #0B2545;
+  background-color: #E3F2FD;
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  color: #FFFFFF;
+  background-color: #0B2545;
+  border-top: 5px solid #FF7A00;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.footer-title {
+  font-size: 1.05rem;
+  color: #FF7A00;
+  background-color: transparent;
+}
+
+.site-footer a {
+  color: #90CAF9;
+  background-color: transparent;
+}
+
+.copyright {
+  margin: 0;
+  padding: 0.8rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #FFFFFF;
+  background-color: #061A33;
+}
+
+/* ---------- Responsive design (media queries) ---------- */
+@media (max-width: 1000px) {
+  .category-grid,
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .search {
+    order: 3;
+    flex: 1 1 100%;
+  }
+
+  .category-grid,
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-layout {
+    flex-direction: column;
+  }
+
+  .detail-image {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .cta-slogan {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .category-grid,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ---------- SEO content sections (ICTWEB443) ---------- */
+.content-section {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3ED;
+  border-radius: 10px;
+}
+
+.content-section h2 {
+  font-size: 1.5rem;
+  color: #0B2545;
+  background-color: transparent;
+}
+
+.content-section h3 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.1rem;
+  color: #1565C0;
+  background-color: transparent;
+  margin: 1rem 0 0.3rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.benefit-list li {
+  margin-bottom: 0.4rem;
+}
+
+.faq h3 {
+  margin-top: 1.2rem;
+}
+
+.cta-box {
+  background-color: #E3F2FD;
+}
+
+.category-card h3 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.15rem;
+  margin: 0.6rem 0 0.3rem;
+  color: #0B2545;
+  background-color: transparent;
+}
+
+.category-card a:hover h3 {
+  color: #1565C0;
+  text-decoration: underline;
+}
+
+.footer-links {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+@media (max-width: 800px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
